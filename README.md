@@ -6,7 +6,7 @@ Site institucional demonstrativo desenvolvido para a **Pousada Villa Imperial**,
 
 Este projeto integra o portfólio comercial da agência **Atomic Tech**, demonstrando qualidade visual, arquitetura organizada, acessibilidade, SEO e desempenho utilizando exclusivamente tecnologias web nativas (sem frameworks).
 
-🔗 **Demonstração ao vivo:** [https://standeaddev.github.io/villa-imperial/](https://standeaddev.github.io/villa-imperial/)
+🔗 **Demonstração ao vivo:** [https://standeaddev.github.io/villa-imperial/](https://standeaddev.github.io/Villa-imperial/)
 
 ---
 
