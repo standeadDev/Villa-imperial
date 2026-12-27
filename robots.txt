@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Substitua pela URL final do repositório ou domínio próprio quando publicar
+Sitemap: https://github.com/standeadDev/Villa-imperial.git
